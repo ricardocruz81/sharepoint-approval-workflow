@@ -1,0 +1,67 @@
+# User Guide — Document Approval Workflow
+
+## How to Submit a Document for Approval
+
+1. Navigate to the **Documents** library on the SharePoint site
+2. Click **Upload → Files** and select your document
+3. Once uploaded, click on the document to open the properties panel
+4. Fill in the required fields:
+   - **Document Category** — select the appropriate type
+   - **Approver Name** — search for and select your approver
+   - **Version** — enter the version number (e.g. 1.0)
+5. Leave **Approval Status** as `Draft`
+6. Click **Save**
+
+The flow will automatically change the status to `Pending` and send an approval request to the approver you selected.
+
+---
+
+## What Happens Next
+
+| Step | Who | What |
+|------|-----|------|
+| 1 | System | Status changes to **Pending** |
+| 2 | System | You receive a confirmation email |
+| 3 | Approver | Receives approval request email with Approve/Reject buttons |
+| 4a | System (if Approved) | Status → **Approved**, you receive confirmation |
+| 4b | System (if Rejected) | Status → **Rejected**, you receive rejection reason |
+
+---
+
+## How to Check Your Document's Status
+
+1. Go to the Documents library
+2. Look at the **Approval Status** column next to your document
+3. Alternatively, check your email — you will receive a notification at each stage
+
+---
+
+## How to Re-submit a Rejected Document
+
+1. Open the rejected document and review the **Rejection Comments** column
+2. Make the required changes
+3. Upload the revised document (or check in a new version)
+4. Change the **Approval Status** back to `Draft`
+5. Save — the flow will restart automatically
+
+---
+
+## For Approvers
+
+When you receive an approval email:
+1. Click **Approve** or **Reject** directly from the email
+2. If rejecting, enter your comments in the **Comments** box — these will be saved to the document record and emailed to the submitter
+3. You can also view the document via the link in the email before deciding
+
+**Note:** Approvals can also be managed via the Power Automate **Approvals** app in Microsoft Teams.
+
+---
+
+## Status Reference
+
+| Status | Meaning |
+|--------|---------|
+| Draft | Newly uploaded, not yet submitted |
+| Pending | Awaiting approver decision |
+| Approved | Approved and active |
+| Rejected | Returned for revision — see Rejection Comments |
